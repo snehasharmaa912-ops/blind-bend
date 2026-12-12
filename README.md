@@ -38,4 +38,4 @@ No build step, no server, no API key.
 - A scan only sees roads inside the view, so edge bends can have inaccurate arrival speeds.
 
 ## Credits
-Road data © OpenStreetMap contributors (ODbL), via Overpass API. Map library: Leaflet (BSD-2). Speed and friction values follow common IRC geometric design practice (IRC:73). Code and documents drafted with Claude (Anthropic).
+Road data © OpenStreetMap contributors (ODbL), via Overpass API. Map library: Leaflet (BSD-2). Speed and friction values follow common IRC geometric design practice (IRC:73). 
