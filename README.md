@@ -3,8 +3,8 @@
 
 Finds road curves that are much slower than the road leading into them, ranks them, and says where the warning sign should go.
 
-- Demo video: 
-- Pitch deck: 
+- Demo video: [ https://drive.google.com/file/d/1JOqlb1aev2QDNxds0kUsF8Y3L6HxIzGt/view?usp=drivesdk ]
+- Pitch deck: [ https://docs.google.com/presentation/d/196otoHXVRAOyPmjNL-ovJvHHjAaQExKp/edit?usp=drivesdk&ouid=110239639644762742101&rtpof=true&sd=true ]
 
 ## 1. Theme
 Safer Speeds on Rural Roads and Highways (Road Safety Hackathon 2027).
