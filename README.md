@@ -27,7 +27,6 @@ A phone-based screening tool. It reads road shape from OpenStreetMap or a GPX ri
 Target: a warning sign far enough ahead of every high-priority curve for riders to slow in time. Measurement in a pilot: speed at curve entry and crash counts at signed sites, before and after installation.
 
 ## 7. Evidence
-[Add two or three sources or field observations of harm at curves: statistics, plus one site you have seen, with place and what happened.]
 
 Tool evidence: `node test.js` runs 16 tests on synthetic road geometry, including recovering known radii within 15%. Not yet validated against surveyed radii or crash records.
 
