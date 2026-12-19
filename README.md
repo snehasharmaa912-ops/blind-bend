@@ -3,8 +3,8 @@
 
 Finds road curves that are much slower than the road leading into them, ranks them, and says where the warning sign should go.
 
-- Demo video: [add Drive link]
-- Pitch deck: [add Drive link]
+- Demo video: 
+- Pitch deck: 
 
 ## 1. Theme
 Safer Speeds on Rural Roads and Highways (Road Safety Hackathon 2027).
@@ -13,7 +13,7 @@ Safer Speeds on Rural Roads and Highways (Road Safety Hackathon 2027).
 Riders and drivers arrive at a curve at open-road speed. When the curve is much tighter than the road leading into it, they have too little distance to slow down, so they brake late or run wide. Maps show the road, but not which curves need a warning sign or how far ahead of the curve the sign should stand.
 
 ## 3. Road users and place
-Two-wheeler riders and drivers of cars, buses and trucks on rural roads and highways, especially hill roads such as those in Uttarakhand. When: [add, from your evidence].
+Two-wheeler riders and drivers of cars, buses and trucks on rural roads and highways, especially hill roads such as those in Uttarakhand.
 
 ## 4. Proposed solution
 A phone-based screening tool. It reads road shape from OpenStreetMap or a GPX ride, measures each curve's radius, compares the comfortable speed with the speed riders arrive at, ranks curves as high, medium or low, and calculates where the sign should stand. A field layer adds downhill slope, a wet-road scenario and banking measured with the phone. Output: a CSV sign plan to verify on the ground.
@@ -27,11 +27,14 @@ A phone-based screening tool. It reads road shape from OpenStreetMap or a GPX ri
 Target: a warning sign far enough ahead of every high-priority curve for riders to slow in time. Measurement in a pilot: speed at curve entry and crash counts at signed sites, before and after installation.
 
 ## 7. Evidence
+India recorded 4,80,583 road accidents and 1,72,890 deaths in 2023, and over-speeding was behind 68.1% of the deaths. Curved roads accounted for 58,626 accidents and 22,263 deaths nationally. In Uttarakhand, curved roads accounted for 369 accidents and 215 deaths, about one in five of the state's 1,691 accidents.
+
+Source: MoRTH, *Road Accidents in India 2023* (Table 3.5, Annexure 22 and the state-wise accident tables).
 
 Tool evidence: `node test.js` runs 16 tests on synthetic road geometry, including recovering known radii within 15%. Not yet validated against surveyed radii or crash records.
 
 ## 8. Feasibility
-Deployed by road authorities and district road safety committees as a screening step before site visits. Software cost is nil (open map data, free hosting). Main cost: the signs, [₹ per sign]. A pilot needs one district road and engineers to verify each flagged site.
+Deployed by road authorities and district road safety committees as a screening step before site visits. Software cost is nil (open map data, free hosting). Main cost: the signs, about ₹3,700 each (an indicative figure from one PWD tender item). A pilot needs one district road and engineers to verify each flagged site.
 
 ## Setup and run
 No build step, no server, no API key.
